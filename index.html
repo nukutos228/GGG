@@ -1018,9 +1018,9 @@ function update2(dt,t){
 
 /* управление */
 var K={g:0,b:0,l:0,r:0},started=false,shake=0;
-var KM={ArrowUp:'g',w:'g',W:'g',ArrowDown:'b',s:'b',S:'b',ArrowLeft:'l',a:'l',A:'l',ArrowRight:'r',d:'r',D:'r'};
-addEventListener('keydown',function(e){if(KM[e.key])K[KM[e.key]]=1});
-addEventListener('keyup',function(e){if(KM[e.key])K[KM[e.key]]=0});
+var KM={ArrowUp:'g',KeyW:'g',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r'};
+addEventListener('keydown',function(e){if(KM[e.code])K[KM[e.code]]=1});
+addEventListener('keyup',function(e){if(KM[e.code])K[KM[e.code]]=0});
 document.querySelectorAll('.pad button').forEach(function(b){
   var k=b.dataset.k;
   b.addEventListener('pointerdown',function(e){e.preventDefault();K[k]=1;b.classList.add('on')});
