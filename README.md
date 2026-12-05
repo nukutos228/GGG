@@ -1,3 +1,4 @@
+<img width="1254" height="1254" alt="favicon-neon-beach" src="https://github.com/user-attachments/assets/3e46db61-75c8-4fa0-9696-be660390d7a5" />
 NEON BEACH
 HUKUTA EDITION
 VERSION 1.0
